@@ -1,0 +1,89 @@
+body {
+  background-color: #faf7fc;
+  color: #2a2433;
+  font-family: "Source Sans 3", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.site-name {
+  color: #4b2a75;
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+nav a {
+  color: #4b2a75;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+h2 {
+  color: #4b2a75;
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 24px;
+}
+
+footer,
+footer p {
+  color: #5d5666;
+  font-size: 14px;
+}
+
+.hero {
+  background-color: #4b2a75;
+  padding: 40px 24px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.hero-title {
+  color: #ffffff;
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.hero-subtitle {
+  color: #e7dcf4;
+  font-size: 18px;
+}
+
+.btn {
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: #ffc845;
+  border: 2px solid #ffc845;
+  color: #2a1846;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  border: 2px solid #4b2a75;
+  color: #4b2a75;
+}
+
+.quote-card {
+  background-color: #f1eaf8;
+  border-left: 6px solid #4b2a75;
+  border-radius: 8px;
+  padding: 16px 24px;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.quote-author {
+  color: #5d5666;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 0 40px;
+  text-align: right;
+}
